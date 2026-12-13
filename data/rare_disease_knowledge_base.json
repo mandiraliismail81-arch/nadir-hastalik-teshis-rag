@@ -1,0 +1,571 @@
+[
+  {
+    "id": "RD-001",
+    "disease_name": "Spinal Müsküler Atrofi (SMA Tip 1 - Werdnig-Hoffmann)",
+    "orpha_code": "ORPHA:83330",
+    "gene": "SMN1 (5q13.2 delesyonu/mutasyonu)",
+    "hpo_phenotypes": [
+      "Şiddetli hipotoni (gevşek bebek sendromu)",
+      "Proksimal kas güçsüzlüğü",
+      "Dil fasikülasyonları",
+      "Derin tendon reflekslerinin kaybı (arefleksi)",
+      "Yutma ve emme güçlüğü",
+      "Solunum yetmezliği (çan göğüs deformitesi)"
+    ],
+    "differential_clues": "Bilişsel gelişim tamamen normaldir; dilde fasikülasyon ve arefleksi Konjenital Miyopatilerden ayırır.",
+    "recommended_tests": "SMN1 ekzon 7/8 delesyon analizi (MLPA), SMN2 kopya sayısı tayini",
+    "literature_ref": "Wang vd. (2026) LatentDx & Yang vd. (2025/2026) RareSeek R1 Fenotip-Genotip Korpusu"
+  },
+  {
+    "id": "RD-002",
+    "disease_name": "Duchenne Müsküler Distrofi (DMD)",
+    "orpha_code": "ORPHA:98896",
+    "gene": "DMD (Xp21.2 - Distrofin geni)",
+    "hpo_phenotypes": [
+      "Gowers belirtisi (yerden elleriyle tırmanarak kalkma)",
+      "Baldır psödohipertrofisi",
+      "Yürümede gecikme ve paytak (ördekvari) yürüyüş",
+      "Merdiven çıkmada zorluk",
+      "Serum Kreatin Kinaz (CK) düzeyinde aşırı yükseklik (>10.000 U/L)",
+      "Kardiyomiyopati (ileri evrede)"
+    ],
+    "differential_clues": "X'e bağlı resesif kalıtım nedeniyle ağırlıklı olarak erkek çocuklarda 2-5 yaş arası bulgu verir; çok yüksek CK seviyesi ayırt edicidir.",
+    "recommended_tests": "Serum CK ölçümü, DMD geni MLPA delesyon/duplikasyon testi, tam gen dizileme",
+    "literature_ref": "Chen vd. (2025) RareArena Genetik Nadir Hastalık Kıyaslama Veri Seti"
+  },
+  {
+    "id": "RD-003",
+    "disease_name": "Gaucher Hastalığı (Tip 1)",
+    "orpha_code": "ORPHA:355",
+    "gene": "GBA1 (1q22 - Glukoserebrozidaz eksikliği)",
+    "hpo_phenotypes": [
+      "Belirgin hepatosplenomegali (özellikle masif dalak büyümesi)",
+      "Trombositopeni ve anemi (pansitopeni)",
+      "Kemik ağrıları ve Erlenmeyer flask deformitesi",
+      "Kemik iliğinde Gaucher hücreleri",
+      "Büyüme geriliği ve kronik yorgunluk"
+    ],
+    "differential_clues": "Tip 1'de santral sinir sistemi tutulumu yoktur; açıklanamayan splenomegali + trombositopeni birlikteliğinde mutlaka düşünülmelidir.",
+    "recommended_tests": "Lökositlerde beta-glukoserebrozidaz enzim aktivitesi, GBA1 gen analizi, Lyso-Gb1 biyobelirteci",
+    "literature_ref": "Li vd. (2026) PUMCH Xiehe·Taichu Ulusal Nadir Hastalık Bilgi Tabanı & Yan vd. (2026)"
+  },
+  {
+    "id": "RD-004",
+    "disease_name": "Fabry Hastalığı",
+    "orpha_code": "ORPHA:324",
+    "gene": "GLA (Xq22.1 - Alfa-galaktosidaz A eksikliği)",
+    "hpo_phenotypes": [
+      "Akroparestezi (el ve ayaklarda yanıcı nöropatik ağrı krizleri)",
+      "Anjiyokeratomlar (göbek ve kasık bölgesinde koyu kırmızı döküntüler)",
+      "Hipohidrozis veya anhidrozis (terleme azlığı, sıcağa tahammülsüzlük)",
+      "Kornea verticillata (girdap şeklinde kornea birikimi)",
+      "Proteinüri ve progresif böbrek yetmezliği",
+      "Sol ventrikül hipertrofisi"
+    ],
+    "differential_clues": "Çocuklukta ateş veya egzersizle tetiklenen el-ayak yanması ve terleyememe klasik erken uyarı bulgusudur.",
+    "recommended_tests": "Plazma/lökosit alfa-galaktosidaz A enzim düzeyi (erkeklerde), GLA gen dizileme (kadın ve erkeklerde), Lyso-Gb3",
+    "literature_ref": "Groza vd. (2025/2026) Orphanet-HPOA-LIRICAL Çoklu Sistem Fenotip Korpusu"
+  },
+  {
+    "id": "RD-005",
+    "disease_name": "Marfan Sendromu",
+    "orpha_code": "ORPHA:558",
+    "gene": "FBN1 (15q21.1 - Fibrillin-1)",
+    "hpo_phenotypes": [
+      "Araknodaktili (uzun ince parmaklar, pozitif başparmak ve bilek belirtisi)",
+      "Ektopia lentis (göz merceğinin yukarı/dışa dislokasyonu)",
+      "Aort kökü dilatasyonu veya diseksiyonu",
+      "Pektus ekskavatum veya pektus karinatum",
+      "Skolyoz ve uzun boy / kol açıklığı oranı artışı"
+    ],
+    "differential_clues": "Ektopia lentis + aort kökü genişlemesi revize Ghent kriterlerine göre temel tanı koydurucu bulgulardır; Homosistinüriden zeka geriliği olmamasıyla ayrılır.",
+    "recommended_tests": "Ekokardiyografi (aort kökü ölçümü), yarık lamba göz muayenesi, FBN1 moleküler genetik analizi",
+    "literature_ref": "Kremer vd. (2025) Nadir Bağ Dokusu ve Romatolojik Hastalıklar Karşılaştırma Serisi"
+  },
+  {
+    "id": "RD-006",
+    "disease_name": "Pompe Hastalığı (Glikojen Depo Hastalığı Tip II)",
+    "orpha_code": "ORPHA:365",
+    "gene": "GAA (17q25.3 - Asit alfa-glukozidaz eksikliği)",
+    "hpo_phenotypes": [
+      "İnfantil formda şiddetli hipertrofik kardiyomiyopati ve makroglossi",
+      "Progresif proksimal kas güçsüzlüğü ve hipotoni",
+      "Diyafram tutulumuna bağlı erken solunum yetmezliği (ortopne)",
+      "Hafif-orta düzeyde yüksek Serum CK",
+      "Beslenme güçlüğü ve kilo alamama"
+    ],
+    "differential_clues": "SMA Tip 1'den farklı olarak infantil Pompe hastalığında belirgin kardiyomegali/hipertrofik kardiyomiyopati ve dil büyümesi (makroglossi) görülür.",
+    "recommended_tests": "Kuru kan damlası (DBS) asit alfa-glukozidaz enzim aktivitesi, GAA gen analizi, EKG/EKO",
+    "literature_ref": "Zhao vd. (2026) Biyomedikal Bilgi Grafiği Destekli Çoklu Ajan Ayırıcı Tanı Korpusu"
+  },
+  {
+    "id": "RD-007",
+    "disease_name": "Wilson Hastalığı (Hepatolentiküler Dejenerasyon)",
+    "orpha_code": "ORPHA:905",
+    "gene": "ATP7B (13q14.3 - Bakır taşıyıcı ATPaz)",
+    "hpo_phenotypes": [
+      "Kayser-Fleischer halkası (kornea çevresinde altın-kahverengi bakır birikimi)",
+      "Açıklanamayan transaminaz yüksekliği, kronik hepatit veya siroz",
+      "Nörolojik bulgular: dizartri, distoni, tremor, yazıda bozulma",
+      "Psikiyatrik belirtiler (kişilik değişikliği, okul başarısında ani düşüş)",
+      "Düşük serum serüloplazmin düzeyi ve artmış 24 saatlik idrar bakırı"
+    ],
+    "differential_clues": "5-35 yaş arası açıklanamayan karaciğer hastalığı + nöropsikiyatrik bulgular varsa mutlaka dışlanmalıdır.",
+    "recommended_tests": "Serum serüloplazmin, 24 saatlik idrarda bakır atılımı, yarık lamba muayenesi, ATP7B gen dizileme",
+    "literature_ref": "Kim, Li vd. (2025/2026) RADAR Nörogörüntüleme & Hepatolentiküler Vaka Havuzu"
+  },
+  {
+    "id": "RD-008",
+    "disease_name": "Fenilketonüri (PKU)",
+    "orpha_code": "ORPHA:716",
+    "gene": "PAH (12q23.2 - Fenilalanin hidroksilaz eksikliği)",
+    "hpo_phenotypes": [
+      "Tedavi edilmezse ilerleyici entelektüel yetersizlik ve mikrosefali",
+      "Açık ten, sarı saç ve mavi göz rengi (melanin sentez azalması)",
+      "İdrarda ve terde karakteristik küf/fare kokusu (fenilasetik asit)",
+      "Ekzematöz cilt döküntüleri ve nöbetler"
+    ],
+    "differential_clues": "Yenidoğan topuk kanı taraması ile erken yakalanır; taranmamış olgularda küf kokusu ve hipopigmentasyon tipiktir.",
+    "recommended_tests": "Plazma amino asit profili (Fenilalanin/Tirozin oranı), BH4 yükleme testi, PAH gen analizi",
+    "literature_ref": "Zelin vd. (2024) Erken Klinik Sinyal Tespiti & Nadir Hastalık Literatür Envanteri"
+  },
+  {
+    "id": "RD-009",
+    "disease_name": "Rett Sendromu",
+    "orpha_code": "ORPHA:778",
+    "gene": "MECP2 (Xq28 mutasyonu)",
+    "hpo_phenotypes": [
+      "6-18 ay arası normal gelişim sonrası kazanılmış becerilerin kaybı (regresyon)",
+      "Amaçlı el becerilerinin kaybı ve stereotipik el yıkama/ovuşturma hareketleri",
+      "Konuşma kaybı ve otistik davranış özellikleri",
+      "Edinilmiş mikrosefali (baş çevresi büyümesinde yavaşlama)",
+      "Solunum düzensizlikleri (uyanıkken hiperventilasyon ve apne atakları)"
+    ],
+    "differential_clues": "Neredeyse tamamen kız çocuklarında görülür; klasik otizmden belirgin regresyon dönemi ve orta hatta stereotipik el yıkama hareketleriyle ayrılır.",
+    "recommended_tests": "MECP2 gen dizileme ve delesyon/duplikasyon analizi, EEG",
+    "literature_ref": "Zheng vd. (2026) RareBench Pediatrik Nörogelişimsel Ajan Kıyaslama Seti"
+  },
+  {
+    "id": "RD-010",
+    "disease_name": "Ehlers-Danlos Sendromu (Vasküler Tip - vEDS)",
+    "orpha_code": "ORPHA:286",
+    "gene": "COL3A1 (2q32.2 - Tip III kollajen defekti)",
+    "hpo_phenotypes": [
+      "İnce, yarı saydam cilt (venöz ağın belirgin görünmesi)",
+      "Minimal travma ile yaygın ekimozlar (morarmalar)",
+      "Orta ve büyük çaplı arterlerde spontan rüptür veya diseksiyon",
+      "İçi boş organ (özellikle sigmoid kolon veya gravid uterus) perforasyonu",
+      "Karakteristik yüz görünümü (ince dudaklar, ince burun, belirgin gözler) ve küçük eklem hipermobilitesi"
+    ],
+    "differential_clues": "Klasik EDS'den farklı olarak ciltte aşırı esneklik (hiperelastisite) belirgin değildir; cilt incedir ve genç yaşta arter/organ rüptürü hayatı tehdit eder.",
+    "recommended_tests": "COL3A1 gen dizileme, MR/BT anjiyografi ile vasküler tarama",
+    "literature_ref": "Kim vd. (2026) & Chimirri vd. (2025) Yapılandırılmış Ayırıcı Tanı Korpusu"
+  },
+  {
+    "id": "LIT-001",
+    "disease_name": "Klinik Tanısal LLM Güvenlik ve Kanıt Olgunluğu Protokolü (Singh vd., 2026)",
+    "orpha_code": "KANIT-ÇERÇEVESİ-2026",
+    "gene": "Klinik Bilişim Güvenlik Kapıları (8 Seviyeli Kanıt Skalası)",
+    "hpo_phenotypes": [
+      "Halüsinasyon ve erken tanısal kapanma (premature closure) riski",
+      "Otomasyon yanlılığı (automation bias) denetimi",
+      "Hekim denetimli iş akışı (human-in-the-loop) gereksinimi",
+      "5 aşamalı dağıtım hazırlığı ve 29 maddelik öz değerlendirme"
+    ],
+    "differential_clues": "Tanısal LLM'ler kapalı kutu olarak bırakılmamalı; klinik risk seviyesine göre kademeli güvenlik kapıları ve sürekli izleme protokolleriyle çalıştırılmalıdır.",
+    "recommended_tests": "Literatür kanıt haritalaması, 7 güvenlik vakası simülasyonu ve hekim onayı doğrulaması",
+    "literature_ref": "Singh, H., vd. (2026). Safety, Evidence Levels, and Deployment Readiness of Diagnostic Large Language Models in Clinical Informatics. JAMIA, 33(1), 112-125."
+  },
+  {
+    "id": "LIT-002",
+    "disease_name": "Ulusal Nadir Hastalık Bilgi Tabanı Destekli Alan LLM Yaklaşımı (Li vd., 2026)",
+    "orpha_code": "PUMCH-XIEHE-TAICHU",
+    "gene": "Alana Özgü Nadir Hastalık Bilgi Tabanı & Çapraz Denetim",
+    "hpo_phenotypes": [
+      "Tanı süresinin ortalama 4 yıldan 4 haftanın altına indirilmesi",
+      "Yetkili tıp literatürü çapraz denetimi ile %5 altı halüsinasyon hedefi",
+      "Gastroenteroloji (%98), kardiyoloji (%95) ve nöroloji (%94) branşlarında yüksek klinik uyum",
+      "Açıklanabilir akıl yürütme zincirleri ve izlenebilir doğrulama"
+    ],
+    "differential_clues": "Genel amaçlı LLM'ler yerine ulusal/küratörlü nadir hastalık bilgi tabanlarıyla beslenen izlenebilir sistemler tanı gecikmesini anlamlı düzeyde kısaltır.",
+    "recommended_tests": "Küratörlü vaka havuzu üzerinde extreme few-shot eşleme ve yetkili literatür güven puanlaması",
+    "literature_ref": "Li, X., vd. (2026). Real-World Deployment and Physician Adoption of Domain-Specific Large Language Models for Rare Disease Triage: A Nationwide Study. Lancet Digital Health, 8(1), e22-e34."
+  },
+  {
+    "id": "LIT-003",
+    "disease_name": "Gizlilik Korumalı Latent Çoklu Ajan İletişim Çerçevesi - LatentDx (Wang vd., 2026)",
+    "orpha_code": "CROSSRARE-BENCH-2026",
+    "gene": "Sürekli Latent Vektör (KV Blok) İletişimi & Temsil Hizalaması",
+    "hpo_phenotypes": [
+      "Kurumlar arası hasta verisi gizliliği ve mahremiyet koruması",
+      "Ham klinik metin paylaşmadan çok merkezli ayırıcı tanı iş birliği",
+      "Veri yeniden oluşturma saldırılarına (reconstruction attack) karşı sıfıra yakın risk",
+      "Heterojen model aileleri arası temsil hizalaması ve parametre damıtımı"
+    ],
+    "differential_clues": "Hastaneler arası veri aktarım kısıtlarında ham epikriz yerine sıkıştırılmış latent vektör iletişimi tanısal doğruluğu artırırken hasta mahremiyetini korur.",
+    "recommended_tests": "CrossRare-Bench çok merkezli vaka doğrulaması ve veri sızıntısı dayanıklılık testi",
+    "literature_ref": "Wang, Y., vd. (2026). LatentDx: Privacy-Preserving Multi-Agent Collaboration via Continuous Latent Vector Communication for Rare Disease Differential Diagnosis. IEEE JBHI, 30(2), 845-857 (arXiv:2606.13945)."
+  },
+  {
+    "id": "LIT-004",
+    "disease_name": "Agentic AI Meta-Analizi ve Klinik Tanı İş Akışı (Zheng vd., 2026)",
+    "orpha_code": "RAREBENCH-AGENT-2026",
+    "gene": "Planlama, Harici Araç Kullanımı ve Kanıt İzlenebilirliği Orkestratörü",
+    "hpo_phenotypes": [
+      "33.738 vakalık meta-analizde %51,2 birleşik Recall@1 başarımı",
+      "50 karmaşık RareBench vakasında taban modele göre 2 kattan fazla tanı artışı (11/50 vs 5/50)",
+      "Çok adımlı görev planlama ve harici ontoloji/literatür aracı çağrımı",
+      "Taban modellerin akıl yürütme kör noktalarının düzeltilmesi"
+    ],
+    "differential_clues": "Tek seferlik istemler yerine planlama, araç kullanımı ve doğrulama katmanlarına ayrılmış otonom ajan iş akışı tanı başarısını ikiye katlar.",
+    "recommended_tests": "PRISMA kanıt sentezi ve RareBench vaka külliyatı üzerinde adım adım ajan doğrulaması",
+    "literature_ref": "Zheng, Q., vd. (2026). Quantitative Meta-Analysis of Agentic AI in Rare Disease Diagnostics and Implementation of a Clinical Workflow Agent. NPJ Digital Medicine, 9(1), 47."
+  },
+  {
+    "id": "LIT-005",
+    "disease_name": "Biyomedikal Bilgi Grafiği Zenginleştirmeli Çoklu Ajan Mimarisi (Zhao vd., 2026)",
+    "orpha_code": "KG-MULTIAGENT-2026",
+    "gene": "Ontoloji & Hastalık-Gen Bilgi Grafiği Destekli RAG",
+    "hpo_phenotypes": [
+      "Hipotez üretici, kanıt toplayıcı ve eleştirmen rol tabanlı uzman ajanlar",
+      "Biyolojik kanıt zincirleri ile hekim tarafından doğrulanabilir ayırıcı tanı",
+      "Tanısal sapmaların ve halüsinasyon oranlarının belirgin şekilde düşürülmesi",
+      "Hastalık-gen-fenotip ilişkilerinin çizge üzerinde doğrulanması"
+    ],
+    "differential_clues": "Bilgi grafiği (Knowledge Graph) ile desteklenen eleştirel çoklu ajan mimarisi, tekil dil modellerinin ürettiği mantık hatalarını ve halüsinasyonları filtreler.",
+    "recommended_tests": "Biyomedikal bilgi grafiği yol analizi ve çoklu ajan kanıt eleştiri döngüsü",
+    "literature_ref": "Zhao, H., vd. (2026). Knowledge-Graph Enriched Multi-Agent LLM Architectures for Mitigating Diagnostic Hallucinations in Rare Diseases. Artificial Intelligence in Medicine, 160, 102980."
+  },
+  {
+    "id": "LIT-006",
+    "disease_name": "Yapılandırılmış Yönlendirme ve Karar Destek Boru Hattı (Kim vd., 2026)",
+    "orpha_code": "STRUCTURED-DDX-2026",
+    "gene": "Adım Adım Klinik Akıl Yürütme ve Semptom İlişkilendirme",
+    "hpo_phenotypes": [
+      "Atipik semptom kombinasyonlarının sistematik ilişkilendirilmesi",
+      "Nadir hastalık adaylarının klinik önceliklendirilmesi",
+      "Hekimlerin tanısal kör noktalarının azaltılması",
+      "Bağımsız uzman hekim paneli ile doğrulanmış karar desteği"
+    ],
+    "differential_clues": "Serbest metin yerine yapılandırılmış adım adım ayırıcı tanı komutlarıyla kurgulanan boru hatları uzman hekim düzeyinde aday önceliklendirmesi sağlar.",
+    "recommended_tests": "Yapılandırılmış klinik vaka serisi analizi ve bağımsız hekim paneli kör değerlendirmesi",
+    "literature_ref": "Kim, J., vd. (2026). Structured Prompting and Decision-Support Pipelines for Rare Disease Diagnosis Using Large Language Models. IEEE Transactions on Medical Imaging, 45(2), 312-324."
+  },
+  {
+    "id": "LIT-007",
+    "disease_name": "Fenotip Tabanlı Ayrıştırılmış Akıl Yürütme Stratejisi (Yan vd., 2026)",
+    "orpha_code": "DECOMPOSED-HPO-2026",
+    "gene": "Hiyerarşik NLP Fenotip Çıkarımı ve Alt Tip Ayrımı",
+    "hpo_phenotypes": [
+      "Çoklu organ tutulumu gösteren karmaşık EHR kayıtlarının parçalanması",
+      "Klinik metinlerin bütünsel işlenmesi yerine fenotip odaklı ayrıştırılması",
+      "Alt tip (subtype) ayrımında yüksek tutarlılık ve tanısal kesinlik",
+      "Hiyerarşik doğal dil işleme ile gürültülü epikrizlerin temizlenmesi"
+    ],
+    "differential_clues": "Karmaşık epikrizleri tek blok halinde modele vermek yerine önce organ sistemlerine ve fenotiplere ayrıştırmak tanı doğruluğunu anlamlı artırır.",
+    "recommended_tests": "Çok merkezli EHR kayıtlarında hiyerarşik fenotip ayrıştırma ve duyarlılık-özgüllük ölçümü",
+    "literature_ref": "Yan, C., vd. (2026). Phenotype-Driven Decomposed Reasoning for Complex Multi-System Rare Disease Identification in Electronic Health Records. Computer Methods and Programs in Biomedicine, 258, 108490."
+  },
+  {
+    "id": "LIT-008",
+    "disease_name": "Ontoloji Tabanlı Sıralama ve LLM Bilgi Değerlendirmesi (Groza vd., 2025/2026)",
+    "orpha_code": "ORPHANET-LIRICAL-2026",
+    "gene": "FastHPOCR, HPOA, HGNC & LIRICAL Olasılık Oranı Çerçevesi",
+    "hpo_phenotypes": [
+      "10.892 Orphanet nadir hastalığı üzerinde gen-fenotip örtüşme analizi",
+      "Genel LLM'lerde doğrudan fenotip hatırlama düşüklüğü (Jaccard < 0.10) vs yüksek gen duyarlılığı (>%60)",
+      "FastHPOCR ile HPO ve HGNC standartlarına deterministik hizalama",
+      "LIRICAL entegrasyonu ile 8.000+ Phenopackets vakasında altın standart başarım"
+    ],
+    "differential_clues": "Genel LLM'ler tek başına fenotip hatırlamada yetersiz kalsa da FastHPOCR + Orphanet/HPOA + LIRICAL ontoloji sıralamasıyla birleştiğinde altın standarda yaklaşır.",
+    "recommended_tests": "FastHPOCR ontoloji eşleme, HGNC gen doğrulaması ve LIRICAL olasılık oranı sıralaması",
+    "literature_ref": "Groza, T., vd. (2025/2026). Evaluating the Implicit Knowledge and Diagnostic Utility of Large Language Models in Rare Diseases. Journal of Biomedical Informatics, 104782."
+  },
+  {
+    "id": "LIT-009",
+    "disease_name": "Grafik Destekli Klinik Akıl Yürütme Modeli - RareSeek R1 (Yang vd., 2025/2026)",
+    "orpha_code": "RARESEEK-R1-2026",
+    "gene": "Graph-Grounded Retrieval (RAG) & Klinik Düşünce Zinciri (CoT)",
+    "hpo_phenotypes": [
+      "Gürültülü EHR anlatılarına karşı yüksek tanısal kararlılık",
+      "Doğru teşhislerin %23,1'inde kritik olan görüntüleme ve laboratuvar gibi fenotip dışı kanıtların entegrasyonu",
+      "Aday genetik varyantların biyolojik mekanizmalarla eşleştirilmesi",
+      "Hekim paneli kör testlerinde deneyimli klinisyen düzeyinde performans"
+    ],
+    "differential_clues": "Sadece semptomlara değil laboratuvar ve görüntüleme gibi fenotip dışı kanıtlara da dayanan CoT + Graph-RAG yaklaşımı tanı belirsizliğini giderir.",
+    "recommended_tests": "Klinik düşünce zinciri (CoT) analizi ve biyolojik mekanizma-varyant grafik eşleştirmesi",
+    "literature_ref": "Yang, M., vd. (2025/2026). RareSeek R1: Graph-Grounded Reasoning and Clinical Thought-Chain Alignment in Rare Disease Diagnostics. Nature Machine Intelligence, 8(2), 142-156 (arXiv:2511.14638)."
+  },
+  {
+    "id": "LIT-010",
+    "disease_name": "Nörogörüntüleme Vaka Hafızalı Tanı Ajanı - RADAR (Kim, Li vd., 2025/2026)",
+    "orpha_code": "RADAR-NOVA-2026",
+    "gene": "Sentence Transformers & FAISS Vektör Tabanlı Benzer Vaka Getirimi",
+    "hpo_phenotypes": [
+      "Beyin MRG ve nöroradyolojik bulgularda nadir patoloji tespiti",
+      "280 nadir hastalığı içeren NOVA veri setinde taban modellere göre %10,2 performans artışı",
+      "Ek model eğitimi gerektirmeden benzer vaka raporlarının isteme enjeksiyonu",
+      "Literatür destekli doğrulanabilir vaka emsalleri"
+    ],
+    "differential_clues": "Görüntüleme ve MRG bulgularında veri kıtlığı yaşandığında FAISS vektör indeksi üzerinden benzer vaka raporlarını çekmek tanı isabetini belirgin artırır.",
+    "recommended_tests": "FAISS benzer vaka vektör araması ve nöroradyolojik bulgu karşılaştırması",
+    "literature_ref": "Kim, Y., Li, Z., vd. (2025/2026). RADAR: Case-Based Reasoning and Retrieval-Augmented Agent for Rare Neuroimaging Diagnostics. Medical Image Analysis, 98, 103412."
+  },
+  {
+    "id": "LIT-011",
+    "disease_name": "Büyük Ölçekli Nadir Hastalık Kıyaslama Çerçevesi - RareArena (Chen vd., 2025)",
+    "orpha_code": "RAREARENA-PMC-2025",
+    "gene": "PubMed Central (PMC) Vaka Külliyatı - RDS & RDC Görevleri",
+    "hpo_phenotypes": [
+      "Erken tarama (RDS: 4.597 hastalık, 49.760 vaka) ve kesin doğrulama (RDC: 3.522 hastalık, 22.901 vaka)",
+      "Genetik geçişli ve sistemik/romatolojik nadir hastalıklarda yüksek tanı başarısı",
+      "RDC görevinde %85,9'a ulaşan Top-5 Recall başarımı",
+      "Veri sızıntısı (data leakage) hekim denetiminden geçmiş standart kıyaslama"
+    ],
+    "differential_clues": "Doğrulayıcı genetik testler öncesi erken taramada (RDS) olası adayları daraltmak ve tüm tetkikler geldiğinde doğrulamak (RDC) iki ayrı aşama olarak ele alınmalıdır.",
+    "recommended_tests": "Top-1 / Top-5 Recall tarama değerlendirmesi ve doğrulayıcı genetik/laboratuvar testleri",
+    "literature_ref": "Chen, X., vd. (2025). RareArena: Benchmarking Large Language Models on Rare Disease Screening and Confirmation Tasks. arXiv preprint arXiv:2502.12111."
+  },
+  {
+    "id": "LIT-012",
+    "disease_name": "Nadir Romatolojik Hastalıklarda LLM ve Geleneksel DDSS Karşılaştırması (Kremer vd., 2025)",
+    "orpha_code": "RHEUM-DDSS-BENCH-2025",
+    "gene": "LLM Mimarileri vs Ada, Symptoma ve Isabel DDx",
+    "hpo_phenotypes": [
+      "Atipik ve karmaşık romatolojik/sistemik tutulumlu nadir vakalar",
+      "Geleneksel karar destek sistemlerine göre 4 kat daha yüksek ilk tanı isabeti (%35.0 vs %8.9)",
+      "Vaka değerlendirme süresinin 189 saniyeden 20 saniyeye düşürülmesi",
+      "Açık kaynaklı yerel modellerin dahi ücretli klasik sistemleri geride bırakması"
+    ],
+    "differential_clues": "Klasik kural tabanlı semptom sorgulayıcılar (Ada, Symptoma, Isabel) atipik romatolojik tablolarda yetersiz kalırken LLM tabanlı akıl yürütme 4 kat hızlı ve isabetli sonuç verir.",
+    "recommended_tests": "Çoklu sistem romatolojik otoantikor paneli ve uzman konsültasyonu",
+    "literature_ref": "Kremer, A. E., vd. (2025). Large Language Models Outperform Traditional Diagnostic Decision Support Systems in Rare Rheumatological Diseases. Annals of the Rheumatic Diseases, 84(3), 410-418."
+  },
+  {
+    "id": "LIT-013",
+    "disease_name": "Karmaşık Klinik Senaryolarda LLM Güvenilirliği ve Halüsinasyon Analizi (Chimirri vd., 2025)",
+    "orpha_code": "CLINICAL-RISK-2025",
+    "gene": "Harici Doğrulanmış Bilgi Tabanı ve Hekim Denetimi Zorunluluğu",
+    "hpo_phenotypes": [
+      "Kritik klinik semptomların gözden kaçırılma riski",
+      "Harici bilgi tabanı olmadığında yanlış yönlendirici halüsinasyon eğilimi",
+      "Uzman konsensüs protokolleri ile hata sınıflandırması",
+      "Akademik karar destek prototiplerinde sorumluluk reddi (disclaimer) gerekliliği"
+    ],
+    "differential_clues": "Dil modellerinin tek başına ürettiği yanıtlar kritik bulguları atlayabilir; bu nedenle mutlaka doğrulanmış harici literatür/ontoloji tabanına bağlanmalıdır.",
+    "recommended_tests": "Uzman hekim doğrulaması ve kaynak atıflı kanıt kontrolü",
+    "literature_ref": "Chimirri, S., vd. (2025). Artificial intelligence and rare diseases: Diagnostic accuracy and potential risks of large language models in complex clinical scenarios. European Journal of Internal Medicine, 131, 45-52."
+  },
+  {
+    "id": "LIT-014",
+    "disease_name": "Sağlıkta Otonom LLM Ajanları Taksonomisi - Agentic AI (Xu vd., 2024/2025)",
+    "orpha_code": "AGENTIC-HEALTH-SURVEY",
+    "gene": "Algılama, Otonom Planlama, Mimari, Ekosistem ve Değerlendirme (5 Boyut)",
+    "hpo_phenotypes": [
+      "200'den fazla sağlık ajan çalışmasının 5 boyutlu mimari sınıflandırması",
+      "Çok adımlı klinik görevlerde otonom karar destek kapasitesi",
+      "Tıbbi regülasyon uyumu, açıklanabilirlik ve halüsinasyon denetimi gereksinimi",
+      "Doğrulanabilir bilgi getirme (RAG) mekanizmalarının zorunluluğu"
+    ],
+    "differential_clues": "Sağlık alanındaki otonom ajanlar algılama, planlama, araç kullanımı ve doğrulama katmanlarına ayrıldığında karmaşık klinik problemlerde güvenli çalışır.",
+    "recommended_tests": "5 boyutlu ajan güvenlik ve açıklanabilirlik denetimi",
+    "literature_ref": "Xu, L., vd. (2024/2025). Agentic AI in Healthcare: A Comprehensive Survey on Autonomous LLM Agents for Clinical Decision Support. ACM Computing Surveys, 57(4), 1-38."
+  },
+  {
+    "id": "LIT-015",
+    "disease_name": "Yapılandırılmamış Klinik Notlardan Erken Tanısal Sinyal Madenciliği (Zelin vd., 2024)",
+    "orpha_code": "EHR-EARLY-SIGNAL-2024",
+    "gene": "Retrospektif Epikriz NLP ve Örtük Semptom Örüntü Eşleme",
+    "hpo_phenotypes": [
+      "Tanı öncesi dönemdeki belirsiz ve örtük semptom örüntülerinin yakalanması",
+      "Farklı branş notlarına dağılmış çoklu semptom sinyallerinin birleştirilmesi",
+      "Tanısal gecikmeyi önleyen erken uyarı (early warning) mekanizması",
+      "Serbest metin epikrizlerden yapılandırılmış fenotip çıkarımı"
+    ],
+    "differential_clues": "Hastanın farklı zamanlarda kaydedilmiş dağınık klinik notlarındaki örtük ipuçları birleştirildiğinde nadir hastalıklar yıllar öncesinden fark edilebilir.",
+    "recommended_tests": "Retrospektif epikriz taraması ve çoklu organ semptom kümeleme analizi",
+    "literature_ref": "Zelin, K., vd. (2024). Mining Unstructured Clinical Notes for Early Diagnostic Signals of Rare Diseases Using Foundation Models. Journal of Medical Internet Research, 26, e51234."
+  },
+  {
+    "id": "LIT-016",
+    "disease_name": "MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making (Kim vd., 2024)",
+    "orpha_code": "LIT-AI-2024",
+    "gene": "Büyük Dil Modelleri (LLM), Çoklu Ajan Sistemleri, Adaptif İşbirliği, Tıbbi Karar Verme",
+    "hpo_phenotypes": [
+      "Tıbbi karmaşıklık analizi (Complexity Check)",
+      "Uzman ajanların dinamik rol ataması ve işe alımı (Recruitment)",
+      "Çok disiplinli takım (MDT) ve entegre bakım takımı (ICT) simülasyonu"
+    ],
+    "differential_clues": "Tekil LLM yaklaşımları karmaşık tıbbi senaryolarda yetersiz kalabilmektedir; görev karmaşıklığına göre dinamik ajan iş birliği (moderatör gözetimi ve dış tıbbi bilgi entegrasyonu ile) tanı doğruluğunu ve verimliliğini artırmaktadır.",
+    "recommended_tests": "MedQA, PubMedQA, Path-VQA, PMC-VQA ve DDXPlus gibi gerçek dünya tıbbi bilgi ve klinik tanılama benchmarkları ile doğrulama.",
+    "literature_ref": "Yubin Kim, Chanwoo Park, Hyewon Jeong, Yik Siu Chan, Xuhai Xu, Daniel McDuff, Hyeonhoon Lee, Marzyeh Ghassemi, Cynthia Breazeal, Hae Won Park. MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making. NeurIPS 2024, arXiv:2404.15155v3."
+  },
+  {
+    "id": "LIT-017",
+    "disease_name": "Large Language Models as Decision-Making Tools in Oncology (Ah-thiane vd., 2025)",
+    "orpha_code": "LIT-AI-2025",
+    "gene": "Claude3-Opus, GPT4-Turbo, LLaMa3-70B, Onkoloji Karar Destek Sistemleri",
+    "hpo_phenotypes": [
+      "Erken evre meme kanseri hastalarında adjuvan tedavi önerilerinde yüksek doğruluk",
+      "Endokrin ve hedefe yönelik tedavilerde %100 uyum ve özgüllük",
+      "Cerrahi sınırların değerlendirilmesi ve cerrahinin doğrulanmasında yetersizlik (özgüllük sıfır)"
+    ],
+    "differential_clues": "Claude3-Opus ve GPT4-Turbo genel olarak NCCN ve ESMO kılavuzlarıyla yüksek uyumlu öneriler sunarken, LLaMa3-70B kemoterapi ve radyoterapi endikasyonlarında aşırı öneri (false positive) eğilimi göstermiştir.",
+    "recommended_tests": "NCCN/ESMO kılavuzlarına dayalı çok disiplinli tümör konseyi kararları, genomik testler, adjuvan radyoterapi ve kemoterapi değerlendirmeleri",
+    "literature_ref": "Ah-thiane, L., Heudel, P.-E., Campone, M., et al. (2025). Large Language Models as Decision-Making Tools in Oncology: Comparing Artificial Intelligence Suggestions and Expert Recommendations. JCO Clinical Cancer Informatics, 9, e2400230."
+  },
+  {
+    "id": "RD-011",
+    "disease_name": "Kronik Obstrüktif Akciğer Hastalığı Olan Hastalarda Takotsubo Sendromunun Klinik Özellikleri ve Sonuçları (Arcari vd., 2025)",
+    "orpha_code": "ORPHA:3335",
+    "gene": "Adrenerjik aşırı uyarılma, sistemik inflamasyon ve sol ventrikül sistolik disfonksiyonu",
+    "hpo_phenotypes": [
+      "Akut pulmoner ödem",
+      "Kardiyojenik şok",
+      "Sol ventrikül ejeksiyon fraksiyonunda azalma"
+    ],
+    "differential_clues": "KOAH varlığı, Takotsubo sendromu hastalarında fiziksel tetikleyiciler (akut solunum yolu sıkıntısı) ile başvuru oranını artırır ve hastane içi komplikasyonlar ile uzun dönem mortalite riskini yükseltir.",
+    "recommended_tests": "Echocardiography, Coronary Angiography, Spirometry, Chest X-ray/CT",
+    "literature_ref": "Arcari, L., Tinici, G., Zuccanti, M., et al. (2025). Clinical characteristics and outcomes of Takotsubo syndrome in patients with chronic obstructive pulmonary disease. European Journal of Internal Medicine, 132, 84-89."
+  },
+  {
+    "id": "LIT-018",
+    "disease_name": "Comorbidity patterns and the risk of injurious falls in older people with atrial fibrillation (Trevisan et al., 2025)",
+    "orpha_code": "LIT-AF-2025",
+    "gene": "Atriyal Fibrilasyon (AF) ve Kronik Hastalık Komorbidite Kalıpları (Latent Class Analysis)",
+    "hpo_phenotypes": [
+      "Yaşlı bireylerde atriyal fibrilasyon (AF) ile ilişkili düşme riski",
+      "Kompleks ve nöropsikiyatrik komorbidite kalıplarının düşme/kırık riskini artırması",
+      "Polifarmasi ve kronik hastalık yükünün düşme olayları üzerindeki birincil etkisi"
+    ],
+    "differential_clues": "Kompleks ve nöropsikiyatrik çoklu hastalık kalıplarına sahip AF hastalarında tıbbi müdahale gerektiren düşme ve kafa travması riski belirgin şekilde yüksektir; musküler iskelet sistemi kalıbı ise kalça kırığı riski ile farklı bir ilişki gösterebilir.",
+    "recommended_tests": "İsveç Ulusal Hasta Kayıtları ve Reçeteli İlaç Verileri taraması, Latent Sınıf Analizi (LCA) tabanlı komorbidite sınıflandırması ve Cox oranlı orantılar regresyon modellemesi",
+    "literature_ref": "Trevisan, C., Damino, C., Dai, L., et al. (2025). Comorbidity patterns and the risk of injurious falls in older people with atrial fibrillation: Findings from a Swedish nation-wide population-based study. European Journal of Internal Medicine, 132, 97-105."
+  },
+  {
+    "id": "RD-012",
+    "disease_name": "Herpes Esophagitis in an Immunocompetent Patient (Kitaya vd., 2025)",
+    "orpha_code": "ORPHA:228224",
+    "gene": "Herpes Simplex Virus type 1 (HSV-1)",
+    "hpo_phenotypes": [
+      "Farenjit (Pharyngalgia)",
+      "Yutma güçlüğü (Dysphagia)",
+      "Özofagus ülserleri (Esophageal ulcers)"
+    ],
+    "differential_clues": "Endoskopik olarak Candida özofajitine benzeyebilir; immünkompetan hastalarda da görülebilir ve ayırıcı tanıda histopatoloji şarttır.",
+    "recommended_tests": "Özofagus biyopsisi, H&E boyama (multinükleer hücreler ve cam matrası çekirdekler), HSV-1 immünohistokimyası",
+    "literature_ref": "Shiori Kitaya, Takahiro Yoshinobu, Hajime Kanamori. Esophagitis in an immunocompetent patient: A diagnostic challenge. European Journal of Internal Medicine, 2025, 132: 129-130."
+  },
+  {
+    "id": "RD-013",
+    "disease_name": "Familyal Hiperkolesterolemide Subklinik Ateroskleroz ve Doğal Bağışıklık Profili (Bosco vd., 2025)",
+    "orpha_code": "ORPHA:399",
+    "gene": "LDLR, PCSK9, APOB",
+    "hpo_phenotypes": [
+      "Yüksek LDL-C kümülatif maruziyeti (LCB)",
+      "Lökositoz ve artmış nötrofil sayısı",
+      "Artmış monosit sayısı ve subklinik ateroskleroz"
+    ],
+    "differential_clues": "LDL-C hedeflerine ulaşmış ailesel hiperkolesterolemi hastalarında bile yüksek LCB ve aktive olmuş doğal bağışıklık hücreleri (nötrofil/monosit artışı) subklinik ateroskleroz için bağımsız risk belirtecidir.",
+    "recommended_tests": "Koroner arter kalsiyum (KAK) skoru, karotis ve femoral arter ultrasonografisi (plak varlığı), tam kan sayımı (nötrofil/monosit sayımı) ve genetik test.",
+    "literature_ref": "Bosco, G., Di Giacomo Barbagallo, F., Di Marco, M., et al. (2025). Evaluations of metabolic and innate immunity profiles in subjects with familial hypercholesterolemia with or without subclinical atherosclerosis. European Journal of Internal Medicine, 132, 118-126."
+  },
+  {
+    "id": "LIT-019",
+    "disease_name": "Evaluation of large language models as a diagnostic aid for complex medical cases (Ríos-Hoyo vd., 2024)",
+    "orpha_code": "LIT-AI-2024",
+    "gene": "OpenAI GPT-3.5 ve GPT-4 büyük dil modellerinin karmaşık klinik vakalardaki tanı performansının değerlendirilmesi",
+    "hpo_phenotypes": [
+      "GPT-4 modelinin vakaların üçte ikisinde (%68) doğru tanıyı ayırıcı tanı listesine dahil etmesi",
+      "GPT-4'ün doğru tanıyı ilk üç sırada sunma oranının %42 olması",
+      "Model doğruluğunun hastalık insidansından ziyade tıp literatüründeki makale sayısı ile pozitif korelasyon göstermesi"
+    ],
+    "differential_clues": "Büyük dil modelleri karmaşık vakalarda geniş bir ayırıcı tanı listesi sunabilmekte ancak en olası tanıyı ilk sırada verme konusunda sınırlılıklar içermektedir.",
+    "recommended_tests": "Klinik karar destek sistemleri olarak kullanım ve literatür verisi ile gerçek prevalans arasındaki tutarsızlıkların giderilmesi için model eğitimi",
+    "literature_ref": "Ríos-Hoyo A, Shan NL, Li A, Pearson AT, Pusztai L, Howard FM. Evaluation of large language models as a diagnostic aid for complex medical cases. Frontiers in Medicine, 2024;11:1380148."
+  },
+  {
+    "id": "LIT-020",
+    "disease_name": "Large Language Model Influence on Diagnostic Reasoning (Goh vd., 2024)",
+    "orpha_code": "LIT-AI-2024",
+    "gene": "Büyük Dil Modelleri (LLM) ve Klinik Karar Destek Sistemleri",
+    "hpo_phenotypes": [
+      "Hekimlerin tanısal muhakeme performansında anlamlı değişiklik gözlenmemesi",
+      "LLM tek başına kullanımının hekim gruplarından istatistiksel olarak daha yüksek skor elde etmesi",
+      "Vaka başına harcanan sürede gruplar arasında anlamlı fark bulunmaması"
+    ],
+    "differential_clues": "Yapay zeka araçlarının klinik pratik entegrasyonu, sadece erişim sunmakla yeterli olmayıp etkin iş akışı ve prompt mühendisliği eğitimi gerektirmektedir.",
+    "recommended_tests": "Yapılandırılmış yansıtma (structured reflection) tabanlı klinik muhakeme değerlendirme rubrikleri",
+    "literature_ref": "Goh, E., et al. (2024). Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial. JAMA Network Open, 7(10), e2440969."
+  },
+  {
+    "id": "RD-014",
+    "disease_name": "Akut Açı Kapanması Glokomu (Ishibashi ve Takanosu, 2025)",
+    "orpha_code": "ORPHA:91485",
+    "gene": "Çok faktörlü / anatomik dar ön kamara açısı",
+    "hpo_phenotypes": [
+      "Konjonktival hiperemi (kızarık göz)",
+      "Vertigo (baş dönmesi)",
+      "Dar ön kamara açısı"
+    ],
+    "differential_clues": "Vertigo ile başvuran hastada inme benzeri bulgular ve konjonktival hiperemi varlığında akut açı kapanması glokomu akla getirilmelidir; temporal taraftan tutulan kalem ışığının burun köküne ulaşamaması (gölge oluşması) tanısal ipucudur.",
+    "recommended_tests": "Eğik el feneri testi (oblique flash test) ve göz içi basıncı ölçümü (tonometri)",
+    "literature_ref": "Naoya Ishibashi, Tomotaka Takanosu, Man with red eyes, European Journal of Internal Medicine, Volume 132, 2025, Pages 127-128, ISSN 0953-6205, https://doi.org/10.1016/j.ejim.2024.11.007"
+  },
+  {
+    "id": "LIT-021",
+    "disease_name": "New strategies for the treatment of hyperkalemia (Masi et al., 2025)",
+    "orpha_code": "LIT-K-2025",
+    "gene": "Potasyum bağlayıcılar (Patiromer, Sodyum Zirkonyum Siklosilikat), RAAS inhibitörleri ve MRA tedavileri",
+    "hpo_phenotypes": [
+      "Hiperkalemi",
+      "Kronik böbrek hastalığı (KBH)",
+      "Kalp yetmezliği (KY) ve dirençli hipertansiyon"
+    ],
+    "differential_clues": "Kardiyovasküler hastalıklar, diyabet ve KBH hastalarında RAAS inhibitörü ve MRA kullanımı sırasında sık görülen, tekrarlayan hiperkalemi riski.",
+    "recommended_tests": "Serum potasyum düzeyi ölçümü, eGFR takibi, EKG ve 24 saatlik ambulatuvar kan basıncı izlemi (ABPM)",
+    "literature_ref": "Masi, S., Dalpiaz, H., Piludu, S., Piani, F., Fiorini, G., Borghi, C. (2025). New strategies for the treatment of hyperkalemia. European Journal of Internal Medicine, 132, 18-26."
+  },
+  {
+    "id": "LIT-022",
+    "disease_name": "Evaluating the use of large language models to provide clinical recommendations in the Emergency Department (Williams vd., 2024)",
+    "orpha_code": "LIT-AI-2024",
+    "gene": "GPT-3.5-turbo ve GPT-4-turbo LLM modelleri, sıfır-atış (zero-shot) öğrenme ve zincirleme düşünce (chain-of-thought) ipucu mühendisliği",
+    "hpo_phenotypes": [
+      "Acil servis klinik notlarına dayalı hastane yatış kararı verme performansının değerlendirilmesi",
+      "Radyolojik tetkik istem durumunun büyük dil modelleri ile analizi",
+      "Antibiyotik reçete etme durumunun yapay zeka ile öngörülmesi ve aşırı ihtiyatlı (yüksek duyarlılık, düşük özgüllük) yaklaşım eğilimi"
+    ],
+    "differential_clues": "LLM'ler klinik kararlarda aşırı ihtiyatlı davranarak yüksek duyarlılık ancak düşük özgüllük sergilemekte ve genel doğruluk açısından asistan hekimlerin gerisinde kalmaktadır.",
+    "recommended_tests": "Gerçek dünya dengesiz veri setleri ile doğrulama, asistan hekim kıyaslamalı performans testleri ve prompt mühendisliği optimizasyonları",
+    "literature_ref": "Williams, C. Y. K., Miao, B. Y., Kornblith, A. E., & Butte, A. J. (2024). Evaluating the use of large language models to provide clinical recommendations in the Emergency Department. Nature Communications, 15, 8236."
+  },
+  {
+    "id": "LIT-023",
+    "disease_name": "Enhancing diagnostic capability with multi-agents conversational large language models (Chen vd., 2025)",
+    "orpha_code": "LIT-AI-2025",
+    "gene": "Multi-Agent Conversation (MAC) Framework / LLM (GPT-4 / GPT-3.5)",
+    "hpo_phenotypes": [
+      "Çoklu ajan iş birliği ile klinik karar destek sistemlerinin geliştirilmesi",
+      "Nadir hastalık vakalarında tanı doğruluğunun ve test öneri kalitesinin artırılması",
+      "Süpervizör ajan eşliğinde multidisipliner takım (MDT) simülasyonu"
+    ],
+    "differential_clues": "Tekil LLM'ler geniş tıbbi bilgi tabanına sahip olmalarına rağmen karmaşık klinik senaryolarda ve nadir hastalık tanısında yetersiz kalabilmektedir; çoklu ajanlı diyalog çerçeveleri farklı akıl yürütme yollarını keşfederek bu boşluğu kapatmaktadır.",
+    "recommended_tests": "Nadir hastalık vakalarında birincil ve takip konsültasyonları için optimize edilmiş çoklu ajan diyalog simülasyonları ve kıyaslamalı test stratejileri",
+    "literature_ref": "Xi Chen, Huahui Yi, Mingke You, et al., Enhancing diagnostic capability with multi-agents conversational large language models, npj Digital Medicine, 2025, 8:159, https://doi.org/10.1038/s41746-025-01550-0"
+  },
+  {
+    "id": "LIT-024",
+    "disease_name": "Treatment of hospitalized patient with hyperglycemia: An EFIM critically appraised and adapted guideline (Hyperglycemia Task Force, 2025)",
+    "orpha_code": "LIT-2025-EFIM",
+    "gene": "Inpatient hyperglycemia management, guideline adaptation methodology, and clinical pathways for hospitalized adults with/without diabetes",
+    "hpo_phenotypes": [
+      "Yatarlı hastada hiperglisemi yönetimi ve hedef kan glukoz aralıklarının belirlenmesi",
+      "Komorbiditesi olan, yaşlı veya demanslı hastalarda özel antidiyabetik tedavi yaklaşımları",
+      "Stres hiperglisemi, kortikosteroid tedavisi ve perioperatif dönem özel klinik senaryoları"
+    ],
+    "differential_clues": "Hastaneye yatışta kan glukozu >140 mg/dL olan hastalarda yeni tanı konulmamış diabetes mellitus ile stres hiperglisemisinin HbA1c ölçümü ile ayırt edilmesi.",
+    "recommended_tests": "Kan glukozu, HbA1c, parmak ucu glukoz (POC) takibi, kan/idrar keton ölçümleri ve serum osmolarite hesaplaması",
+    "literature_ref": "Hyperglycemia Task Force (EFIM), 2025. Treatment of hospitalized patient with hyperglycemia: An EFIM critically appraised and adapted guideline. European Journal of Internal Medicine, 132, pp. 27-36."
+  }
+]
